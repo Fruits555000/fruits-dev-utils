@@ -9,7 +9,7 @@ using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Text;
 
-namespace FruitsDevUtils.Data
+namespace FruitsDevUtils.Data;
 
 /// <summary>
 /// A class that allows the easy serialization/deserialization of objects of most types/classes.
